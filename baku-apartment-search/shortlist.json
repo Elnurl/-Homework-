@@ -1,0 +1,119 @@
+{
+  "search_date": "2026-08-17",
+  "source": "bina.az",
+  "criteria": {
+    "location": "20 Yanvar metro, Baku",
+    "rooms_min": 3,
+    "area_m2_min": 75,
+    "rent_azn_max": 800,
+    "condition": "newly renovated, modern, well-maintained",
+    "furniture": "fully furnished"
+  },
+  "scan": {
+    "numeric_matches": 127,
+    "furnished_after_exclusions": 30,
+    "notes": "Roommate, daily, sale, and unfurnished ads were excluded. Duplicate ads for the same unit were grouped."
+  },
+  "priority": [
+    {
+      "rank": 1,
+      "id": "6343480",
+      "url": "https://bina.az/items/6343480",
+      "price_azn": 700,
+      "area_m2": 105,
+      "rooms": 3,
+      "floor": "3/19",
+      "building": "Melissa Park",
+      "address": "Həsən Bəy Zərdabi küçəsi",
+      "updated": "2026-08-05",
+      "furnished": true,
+      "why": "Best value in a modern complex; dual-aspect, 2 bathrooms, furniture and appliances included."
+    },
+    {
+      "rank": 2,
+      "id": "6336837",
+      "url": "https://bina.az/items/6336837",
+      "duplicates": ["6336556", "6338525"],
+      "price_azn": 799,
+      "area_m2": 110,
+      "rooms": 3,
+      "floor": "13/21",
+      "building": "MAIN MTK",
+      "walk_to_metro_min": 5,
+      "updated": "2026-07-31",
+      "furnished": true,
+      "extra_fees": "45 AZN komendant; typically 30% agency",
+      "why": "Largest modern-complex option; newly renovated and unused."
+    },
+    {
+      "rank": 3,
+      "id": "6381458",
+      "url": "https://bina.az/items/6381458",
+      "price_azn": 800,
+      "area_m2": 85,
+      "rooms": 3,
+      "floor": "13/20",
+      "building": "Rahatlığın Məkanı",
+      "address": "Müzəffər Həsənov küçəsi",
+      "updated": "2026-08-16",
+      "furnished": true,
+      "why": "Newest listing with a clearly modern furnished kitchen."
+    },
+    {
+      "rank": 4,
+      "id": "6377372",
+      "url": "https://bina.az/items/6377372",
+      "price_azn": 800,
+      "area_m2": 75,
+      "rooms": 3,
+      "floor": "10/17",
+      "building": "Melissa Park",
+      "walk_to_metro_min": 12,
+      "updated": "2026-08-15",
+      "furnished": true,
+      "extra_fees": "400 AZN deposit; 25% office fee",
+      "why": "Most contemporary interior among Melissa Park options at this budget."
+    },
+    {
+      "rank": 5,
+      "id": "6323447",
+      "url": "https://bina.az/items/6323447",
+      "duplicates": ["6324980", "6324684"],
+      "price_azn": 800,
+      "area_m2": 78,
+      "rooms": 3,
+      "floor": "19/20",
+      "building": "ASP",
+      "address": "Həsən bəy Zərdabi prospekti",
+      "walk_to_metro_min": 3,
+      "updated": "2026-07-27",
+      "furnished": true,
+      "why": "Closest to the 20 Yanvar exit; fully furnished with higher-end finishes."
+    },
+    {
+      "rank": 6,
+      "id": "6381221",
+      "url": "https://bina.az/items/6381221",
+      "duplicates": ["6381414"],
+      "price_azn": 800,
+      "area_m2": 90,
+      "rooms": 3,
+      "floor": "13/18",
+      "address": "Şərifzadə",
+      "walk_to_metro_min": 5,
+      "updated": "2026-08-16",
+      "furnished": true,
+      "why": "New furniture and appliances; posted yesterday."
+    }
+  ],
+  "runners_up": [
+    {"id": "6381847", "url": "https://bina.az/items/6381847", "price_azn": 800, "area_m2": 80, "note": "2 min to metro; free from the 5th"},
+    {"id": "6367555", "url": "https://bina.az/items/6367555", "price_azn": 800, "area_m2": 80, "note": "Yüksəliş, Samsung electronics"},
+    {"id": "6307243", "url": "https://bina.az/items/6307243", "price_azn": 800, "area_m2": 100, "note": "Meşə Parkı, dishwasher, parking"},
+    {"id": "6271008", "url": "https://bina.az/items/6271008", "price_azn": 800, "area_m2": 78, "note": "Melissa Park super repair"},
+    {"id": "6231677", "url": "https://bina.az/items/6231677", "price_azn": 799, "area_m2": 120, "note": "Largest 3-room; more classic interior"},
+    {"id": "6335980", "url": "https://bina.az/items/6335980", "price_azn": 800, "area_m2": 105, "note": "Premium building, underground parking"},
+    {"id": "6001420", "url": "https://bina.az/items/6001420", "price_azn": 800, "area_m2": 114, "note": "H. Zərdabi super repair"},
+    {"id": "6368536", "url": "https://bina.az/items/6368536", "price_azn": 800, "area_m2": 85, "note": "2 min to metro, AC in every room"}
+  ]
+}
